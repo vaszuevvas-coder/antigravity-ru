@@ -1802,3 +1802,39 @@ test('20. Локализация обновления Antigravity v2.34.0 (Orche
 
 
 
+
+test('21. Локализация обновления Antigravity v2.35–v2.39 (Входящие, ветки, секреты, Computer Use, диктовка, накопленные сбросы, v2.3.7)', () => {
+  const dict = loadDictionary();
+  const rt = createRuntimeTranslator(dict);
+  const cat = dict.categories.find((c) => c.id === 'v239_updates');
+  assert.ok(cat, 'категория v239_updates должна существовать');
+  assert.ok(cat.count >= 1000, `ожидалось >= 1000 записей, получено ${cat.count}`);
+
+  const cases = {
+    'Inbox Mode': 'Режим «Входящие»',
+    'Snooze conversation': 'Отложить диалог',
+    'Add secret': 'Добавить секрет',
+    'Reply in thread': 'Ответить в ветке',
+    'Use 1 banked reset?': 'Использовать 1 накопленный сброс?',
+    'Model Selection': 'Выбор модели',
+    'Computer app access': 'Доступ к приложениям компьютера',
+    'Search settings...': 'Поиск в настройках...',
+    'Bad voice call': 'Плохой голосовой звонок',
+    'Good voice call': 'Хороший голосовой звонок',
+  };
+  for (const [en, ru] of Object.entries(cases)) {
+    assert.equal(dict.allEntries.get(en), ru, `словарь: ${en}`);
+    assert.equal(rt.translateString(en), ru, `DOM-рантайм: ${en}`);
+  }
+
+  // Каждая новая запись: непустой перевод с кириллицей и ключ без хвостовых пробелов (фрагменты конкатенации не допускаются)
+  for (const [en, ru] of Object.entries(cat.entries)) {
+    assert.ok(/[\u0400-\u04FF]/.test(ru), `нет кириллицы в переводе: ${en}`);
+    assert.equal(en, en.trim(), `ключ с краевыми пробелами: ${JSON.stringify(en)}`);
+  }
+
+  // Рискованные литералы основного процесса Electron не должны попадать в словарь
+  for (const risky of ['Invalid URL', 'Timed out', 'Window closed', 'Always allow', 'Never allow']) {
+    assert.equal(cat.entries[risky], undefined, `рискованный литерал в словаре: ${risky}`);
+  }
+});

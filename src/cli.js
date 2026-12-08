@@ -80,7 +80,7 @@ function parseArgs(argv) {
 
 function printHelp() {
   console.log(`
-Русификатор Google Antigravity (v2.3.6)
+Русификатор Google Antigravity (v2.3.7)
 Поддержка: Antigravity 2.0 (Electron), Antigravity IDE (VS Code) и ИИ-агент
 
 Использование:

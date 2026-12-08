@@ -11,7 +11,7 @@
 [![Лицензия MIT](https://img.shields.io/badge/%D0%9B%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F-MIT-9333ea?style=for-the-badge)](LICENSE)
 
 <h3>
-  <a href="https://github.com/vaszuevvas-coder/antigravity-ru/releases/latest/download/antigravity-ru-v2.3.6.zip">📥 Скачать готовый архив (antigravity-ru-v2.3.6.zip)</a>
+  <a href="https://github.com/vaszuevvas-coder/antigravity-ru/releases/latest/download/antigravity-ru-v2.3.7.zip">📥 Скачать готовый архив (antigravity-ru-v2.3.7.zip)</a>
   <span> · </span>
   <a href="#%D0%B1%D1%8B%D1%81%D1%82%D1%80%D0%B0%D1%8F-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0">🚀 Инструкция по установке</a>
   <span> · </span>
@@ -71,7 +71,7 @@
 
 ### Способ 1. Для всех пользователей (без Git и командной строки — на Windows)
 
-1. Скачайте готовый архив **[`antigravity-ru-v2.3.6.zip`](https://github.com/vaszuevvas-coder/antigravity-ru/releases/latest/download/antigravity-ru-v2.3.6.zip)** со страницы [Releases](https://github.com/vaszuevvas-coder/antigravity-ru/releases/latest) и распакуйте его в любую удобную папку.
+1. Скачайте готовый архив **[`antigravity-ru-v2.3.7.zip`](https://github.com/vaszuevvas-coder/antigravity-ru/releases/latest/download/antigravity-ru-v2.3.7.zip)** со страницы [Releases](https://github.com/vaszuevvas-coder/antigravity-ru/releases/latest) и распакуйте его в любую удобную папку.
 2. Дважды нажмите на файл **`Запустить русификатор.bat`**.
    > *Если на компьютере ещё не установлен Node.js, лаунчер сам предложит автоматически установить официальный Node.js LTS в один клик.*
 3. В открывшемся окне графического установщика отметьте нужные компоненты.

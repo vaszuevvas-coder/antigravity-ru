@@ -1,6 +1,6 @@
 {
   "name": "antigravity-ru",
-  "version": "2.3.6",
+  "version": "2.3.7",
   "description": "Комплексный русификатор для Google Antigravity (Antigravity 2.0, Antigravity IDE и ИИ-агента) с GUI, CLI, авто-бэкапом и откатом",
   "type": "commonjs",
   "main": "src/cli.js",
